@@ -1,0 +1,34 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Belgrano Web{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="/">Inicio</a>
+        <a href="/belgrano/">Belgrano</a>
+        <a href="/historia/">Historia</a>
+        <a href="/jugadores/">Jugadores</a>
+        <a href="/galeria/">Galería</a>
+        <a href="/contacto/">Contacto</a>
+    </nav>
+</header>
+
+<main>
+    {% block content %}
+    {% endblock %}
+</main>
+
+<footer>
+    Proyecto Web - Club Atlético Belgrano © 2025
+</footer>
+
+</body>
+</html>

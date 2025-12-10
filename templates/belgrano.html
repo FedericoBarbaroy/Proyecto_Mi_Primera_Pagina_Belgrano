@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Belgrano{% endblock %}
+
+{% block content %}
+<h1>Club Atlético Belgrano</h1>
+<p>Bienvenido a la página del más Convocante del Interior  🏴‍☠️</p>
+
+<img src="{% static 'img/belgrano.png' %}" width="300px">
+<p><a href="{% url 'inicio' %}">Volver al inicio</a></p>
+{% endblock %}
+

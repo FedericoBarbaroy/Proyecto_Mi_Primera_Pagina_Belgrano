@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block title %}Jugadores - Belgrano{% endblock %}
+
+{% block content %}
+<h1>Jugadores Destacados</h1>
+
+<ul>
+    <li>Juan Manuel “el Picante” Pereyra</li>
+    <li>Guillermo Farré</li>
+    <li>Mario Bolatti</li>
+    <li>El Mudo Vázquez</li>
+</ul>
+
+<p>Estos ídolos marcaron etapas históricas del club.</p>
+
+<hr>
+
+<h2>Jugadores cargados en la Base de Datos</h2>
+
+<ul>
+    {% for j in jugadores %}
+        <li>{{ j.nombre }} {{ j.apellido }} - Nº {{ j.numero }}</li>
+    {% empty %}
+        <p>No hay jugadores cargados aún.</p>
+    {% endfor %}
+</ul>
+
+<br>
+<a href="{% url 'crear_jugador' %}" style="font-size:18px;">➕ Crear nuevo jugador</a>
+
+{% endblock %}

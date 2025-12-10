@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block title %}Galería{% endblock %}
+
+{% block content %}
+<h1>Galería Fotográfica</h1>
+
+<div class="galeria">
+    <img src="{% static 'img/belgrano1.jpg' %}">
+    <img src="{% static 'img/belgrano2.jpg' %}">
+    <img src="{% static 'img/estadio.jpg' %}">
+    <img src="{% static 'img/ascenso.jpg' %}">
+</div>
+{% endblock %}
